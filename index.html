@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>FoodwaGon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <section class="main header">
+        <div class="container">
+            <div class="logo">
+                <img src="./assets/images/logo.png" alt="">
+            </div>
+            <div class="location">
+                <span>Deliver to:</span><i class="fa-solid fa-location-dot"></i>Current Location <span>Mohammadpur Bus
+                    Stand, Dhaka</span>
+            </div>
+            <div class="header-btns">
+                <a href="#" id="Search"><i class="fa-solid fa-magnifying-glass"></i> <span>Search Food</span></a>
+                <a href="#" id="login-btn"><i class="fa-solid fa-user"></i> <span>Login</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="main hero">
+        <div class="container">
+            <img id="hero-img" src="./assets/images/hero-img.png" alt="">
+            <h1>Are you starving?</h1>
+            <p>Within a few clicks, find meals that are accessible near you</p>
+            <div class="order-card">
+                <div class="top">
+                    <a id="delivery" href="#"><i class="fa-solid fa-motorcycle"></i>Delivery</a>
+                    <a id="pickup" href="#"><i class="fa-solid fa-bag-shopping"></i>Pickup</a>
+                </div>
+                <div class="bottom">
+                    <div class="address">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <input type="text" placeholder="Enter Your Address">
+                    </div>
+                    <a id="find-food" href="#"><i class="fa-solid fa-magnifying-glass"></i><span>Find Food</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="main flash-deals">
+        <div class="container">
+            <div class="flash-deal-card">
+                <div class="flash-deal-card-img">
+                    <img src="./assets/images/flash-deal/greys-vage.png" alt="">
+                    <div class="discount">
+                        <h3>15</h3>
+                        <p><span>%</span><br><span>off</span></p>
+                    </div>
+                </div>
+                <div class="flash-deal-card-title">
+                    <h4>Greys Vage</h4>
+                </div>
+                <div class="remaining">
+                    <p>6 Days Remaining</p>
+                </div>
+            </div>
+
+            <div class="flash-deal-card">
+                <div class="flash-deal-card-img">
+                    <img src="./assets/images/flash-deal/greys-vage.png" alt="">
+                    <div class="discount">
+                        <h3>15</h3>
+                        <p><span>%</span><br><span>off</span></p>
+                    </div>
+                </div>
+                <div class="flash-deal-card-title">
+                    <h4>Greys Vage</h4>
+                </div>
+                <div class="remaining">
+                    <p>6 Days Remaining</p>
+                </div>
+            </div>
+
+            <div class="flash-deal-card">
+                <div class="flash-deal-card-img">
+                    <img src="./assets/images/flash-deal/greys-vage.png" alt="">
+                    <div class="discount">
+                        <h3>15</h3>
+                        <p><span>%</span><br><span>off</span></p>
+                    </div>
+                </div>
+                <div class="flash-deal-card-title">
+                    <h4>Greys Vage</h4>
+                </div>
+                <div class="remaining">
+                    <p>6 Days Remaining</p>
+                </div>
+            </div>
+
+            <div class="flash-deal-card">
+                <div class="flash-deal-card-img">
+                    <img src="./assets/images/flash-deal/greys-vage.png" alt="">
+                    <div class="discount">
+                        <h3>15</h3>
+                        <p><span>%</span><br><span>off</span></p>
+                    </div>
+                </div>
+                <div class="flash-deal-card-title">
+                    <h4>Greys Vage</h4>
+                </div>
+                <div class="remaining">
+                    <p>6 Days Remaining</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="work">
+        <div class="container">
+            <h2>How does it work</h2>
+            <div class="work-grid-container">
+                <div class="work-item">
+                    <img src="./assets/images/select-location.png" alt="">
+                    <h4>Select location</h4>
+                    <p>Choose the location where your food will be delivered.</p>
+                </div>
+                <div class="work-item">
+                    <img src="./assets/images/choose-order.png" alt="">
+                    <h4>Choose order</h4>
+                    <p>Check over hundreds of menus to pick your favorite food</p>
+                </div>
+                <div class="work-item">
+                    <img src="./assets/images/pay-advance.png" alt="">
+                    <h4>Pay advanced</h4>
+                    <p>It's quick, safe, and simple. Select several methods of payment</p>
+                </div>
+                <div class="work-item">
+                    <img src="./assets/images/donut.png" alt="">
+                    <h4>Enjoy meals</h4>
+                    <p>Food is made and delivered directly to your home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="popular">
+        <div class="container">
+            <h2>Popular items</h2>
+
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="carousel-item-inner">
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="carousel-item-inner">
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="carousel-item-inner">
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                            <div class="popular-card">
+                                <div class="popular-card-img">
+                                    <img src="./assets/images/cheese-burger.png" alt="">
+                                </div>
+                                <h4 class="popular-card-title">Cheese Burger</h4>
+                                <p class="popular-card-location"><i class="fa-solid fa-location-dot"></i>Burger Arena
+                                </p>
+                                <p class="popular-card-price">$3.88</p>
+                                <a class="popular-order-btn" href="#">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="featured-resturants main">
+        <div class="container">
+            <h2>Featured Restaurants</h2>
+            <div class="featured-resturants-grid-container">
+                <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/rasturants/foodworld.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="./assets/images/rasturants/foodworld-prof.png" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="close-now">Close Now</a>
+                </div>
+
+                 <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/cheese-burger.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="open-now">Open Now</a>
+                </div>
+
+                 <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/rasturants/foodworld.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="./assets/images/rasturants/foodworld-prof.png" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="close-now">Close Now</a>
+                </div>
+
+                 <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/cheese-burger.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="open-now">Open Now</a>
+                </div>
+
+                 <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/cheese-burger.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="open-now">Open Now</a>
+                </div>
+
+                 <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/rasturants/foodworld.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="./assets/images/rasturants/foodworld-prof.png" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="close-now">Close Now</a>
+                </div>
+
+                 <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/cheese-burger.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="open-now">Open Now</a>
+                </div>
+
+                 <!-- featured-resturants-card -->
+                <div class="featured-resturants-card">
+                    <div class="featured-resturants-card-img">
+                        <div class="resturants-card-badges">
+                            <a href="#" class="resturants-discount">10% off</a>
+                            <a href="#" class="resturants-delivery"><i class="fa-solid fa-clock"></i>Fast</a>
+                        </div>
+                        <img src="./assets/images/cheese-burger.png" alt="">
+                    </div>
+                    <div class="resturant-info">
+                        <img class="resturant-profile" src="./assets/images/rasturants/ruby.png" alt="">
+                        <div class="rasturant-ratings">
+                            <h4>Ruby Tuesday</h4>
+                            <div class="rating-value">
+                                <i class="fa-solid fa-star"></i> 26
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="open-now">Open Now</a>
+                </div>
+            </div>
+            <a href="#" class="view-all" >View All <i class="fa-solid fa-angle-right"></i></a>
+        </div>
+    </section>
+
+    <section class="search-by-food" >
+        <div class="container">
+            <h2>Search by Food</h2>
+            <div class="food-view-all">
+                 <a href="#" >View All <i class="fa-solid fa-angle-right"></i></a>
+            </div>
+            <div class="food-grid">
+                <div class="food">
+                    <img src="./assets/images/food/pizza.png" alt="">
+                    <h4>Pizza</h4>
+                </div>
+                <div class="food">
+                    <img src="./assets/images/food/pizza.png" alt="">
+                    <h4>Pizza</h4>
+                </div>
+                <div class="food">
+                    <img src="./assets/images/food/pizza.png" alt="">
+                    <h4>Pizza</h4>
+                </div>
+                <div class="food">
+                    <img src="./assets/images/food/pizza.png" alt="">
+                    <h4>Pizza</h4>
+                </div>
+                <div class="food">
+                    <img src="./assets/images/food/pizza.png" alt="">
+                    <h4>Pizza</h4>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>

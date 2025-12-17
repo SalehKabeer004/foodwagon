@@ -1,0 +1,83 @@
+@media only screen and (max-width:1025px) {
+    .container {
+        width: 90% !important;
+    }
+
+    .header .location,
+    .header .header-btns span {
+        display: none !important;
+    }
+
+    .header #login-btn {
+        box-shadow: none;
+    }
+
+    .flash-deals .container,
+    .work .work-grid-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .flash-deal-card {
+        align-items: center;
+    }
+
+    .featured-resturants .featured-resturants-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        
+    }
+
+    .search-by-food .food-grid {
+        flex-wrap:wrap;
+    }
+
+}
+
+@media only screen and (max-width:769px) {
+
+    .hero #hero-img {
+        z-index: 1;
+    }
+
+    .hero .order-card {
+        width: 100%;
+    }
+
+    .featured-resturants .featured-resturants-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+}
+
+@media only screen and (max-width:501px) {
+
+    .hero #hero-img {
+        top: 0;
+        right: -65px;
+        transform: rotate(180deg);
+        width: 70%;
+    }
+
+    .order-card .bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .order-card .address {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .order-card #find-food {
+        width: 50%;
+    }
+
+    .flash-deals .container,
+    .work .work-grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-resturants .featured-resturants-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+}
